@@ -1,5 +1,5 @@
 {
-    "projectId": "appwrite-nextjs-starter",
+    "projectId": "698c5b69002d7ceeab90",
     "projectName": "appwrite-nextjs-starter",
     "settings": {
         "services": {
@@ -37,6 +37,7 @@
             }
         }
     },
+    "functions": [],
     "databases": [
         {
             "$id": "sample",
@@ -205,6 +206,5 @@
             "antivirus": true
         }
     ],
-    "teams": [],
-    "functions": []
+    "teams": []
 }

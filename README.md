@@ -122,7 +122,7 @@ appwrite push buckets
 2. 🔄 Set the **Authorization callback URL** to:
 
 ```
-https://cloud.appwrite.io/v1/account/sessions/oauth2/callback/github/appwrite-nextjs-starter
+https://backend.cdp.vn/v1/account/sessions/oauth2/callback/github/appwrite-nextjs-starter
 ```
 
 3. 🔐 After creating the OAuth App, you'll receive a **Client ID** and need to generate a **Client Secret**.

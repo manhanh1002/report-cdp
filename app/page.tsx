@@ -218,7 +218,7 @@ export default async function Home() {
             <li className="flex items-center space-x-3">
               <span className="text-xl">☁️</span>
               <a
-                href="https://cloud.appwrite.io"
+                href="https://backend.cdp.vn/"
                 className="text-primary hover:text-primary/80 underline"
               >
                 Appwrite
@@ -396,7 +396,7 @@ export default async function Home() {
                 to:
               </p>
               <div className="bg-gray-900 rounded-lg p-4 font-mono text-sm text-green-400">
-                https://cloud.appwrite.io/v1/account/sessions/oauth2/callback/github/appwrite-nextjs-starter
+                https://backend.cdp.vn/v1/account/sessions/oauth2/callback/github/appwrite-nextjs-starter
               </div>
             </li>
             <li>
